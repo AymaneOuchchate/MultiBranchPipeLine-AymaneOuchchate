@@ -1,0 +1,9 @@
+target/
+.local-ci/
+.m2/
+.idea/
+.vscode/
+*.log
+*.iml
+.env
+~$*.docx
