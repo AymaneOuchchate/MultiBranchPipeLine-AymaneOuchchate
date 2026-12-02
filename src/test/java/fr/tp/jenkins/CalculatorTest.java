@@ -6,6 +6,15 @@ import static org.junit.jupiter.api.Assertions.*;
 class CalculatorTest {
     private final Calculator calculator = new Calculator();
 
+    @Test void averagesWithoutIntegerTruncation() { assertEquals(2.5, calculator.average(2, 3)); }
+    @Test void averagesNegativeNumbers() { assertEquals(-3.0, calculator.average(-2, -4)); }
+    @Test void rejectsAnEmptyAverage() {
+        assertThrows(IllegalArgumentException.class, () -> calculator.average());
+    }
+    @Test void averagesLargeIntegersWithoutOverflow() {
+        assertEquals((double) Integer.MAX_VALUE, calculator.average(Integer.MAX_VALUE, Integer.MAX_VALUE));
+    }
+
     @Test void addsPositiveNumbers() { assertEquals(12, calculator.add(8, 4)); }
     @Test void addsNegativeNumbers() { assertEquals(-12, calculator.add(-8, -4)); }
     @Test void zeroIsNeutralForAddition() { assertEquals(8, calculator.add(8, 0)); }

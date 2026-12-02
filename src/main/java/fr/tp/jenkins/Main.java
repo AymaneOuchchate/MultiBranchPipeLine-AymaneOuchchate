@@ -10,5 +10,6 @@ public final class Main {
         System.out.println("Soustraction : 8 - 4 = " + calculator.subtract(8, 4));
         System.out.println("Multiplication : 8 * 4 = " + calculator.multiply(8, 4));
         System.out.println("Division : 8 / 4 = " + calculator.divide(8, 4));
+        System.out.println("Moyenne : [5, 10, 15] = " + calculator.average(5, 10, 15));
     }
 }
