@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-02",
+  "timezone": "Africa/Casablanca",
+  "jenkins": "2.580.2",
+  "repository": "https://github.com/AymaneOuchchate/MultiBranchPipeLine-AymaneOuchchate",
+  "source": "GitHub par HTTPS",
+  "trigger": "Scan Multibranch manuel",
+  "branches": [
+    {
+      "branch": "develop",
+      "build": 2,
+      "result": "SUCCESS",
+      "commit": "5038bce6071789f944fc316f9b372cd16b2982f3",
+      "durationSeconds": 48.27,
+      "tests": 12,
+      "failures": 0,
+      "skipped": 0,
+      "delivery": "SKIPPED_FOR_CONDITIONAL",
+      "artifacts": [],
+      "stages": [
+        {
+          "name": "Checkout",
+          "status": "SUCCESS"
+        },
+        {
+          "name": "Contexte",
+          "status": "SUCCESS"
+        },
+        {
+          "name": "Compiler",
+          "status": "SUCCESS"
+        },
+        {
+          "name": "Tests",
+          "status": "SUCCESS"
+        },
+        {
+          "name": "JAR",
+          "status": "SUCCESS"
+        },
+        {
+          "name": "Executer",
+          "status": "SUCCESS"
+        },
+        {
+          "name": "Livrer main",
+          "status": "NOT_EXECUTED"
+        },
+        {
+          "name": "Declarative: Post Actions",
+          "status": "SUCCESS"
+        }
+      ]
+    },
+    {
+      "branch": "feature/moyenne",
+      "build": 2,
+      "result": "SUCCESS",
+      "commit": "49c199787289c144bf116ec21dea9a7309bfe59b",
+      "durationSeconds": 79.16,
+      "tests": 16,
+      "failures": 0,
+      "skipped": 0,
+      "delivery": "SKIPPED_FOR_CONDITIONAL",
+      "artifacts": [],
+      "stages": [
+        {
+          "name": "Checkout",
+          "status": "SUCCESS"
+        },
+        {
+          "name": "Contexte",
+          "status": "SUCCESS"
+        },
+        {
+          "name": "Compiler",
+          "status": "SUCCESS"
+        },
+        {
+          "name": "Tests",
+          "status": "SUCCESS"
+        },
+        {
+          "name": "JAR",
+          "status": "SUCCESS"
+        },
+        {
+          "name": "Executer",
+          "status": "SUCCESS"
+        },
+        {
+          "name": "Livrer main",
+          "status": "NOT_EXECUTED"
+        },
+        {
+          "name": "Declarative: Post Actions",
+          "status": "SUCCESS"
+        }
+      ]
+    },
+    {
+      "branch": "main",
+      "build": 2,
+      "result": "SUCCESS",
+      "commit": "5038bce6071789f944fc316f9b372cd16b2982f3",
+      "durationSeconds": 49.12,
+      "tests": 12,
+      "failures": 0,
+      "skipped": 0,
+      "delivery": "ARCHIVED",
+      "artifacts": [
+        "target/multibranch-pipeline-1.0.0.jar",
+        "target/provenance.txt"
+      ],
+      "stages": [
+        {
+          "name": "Checkout",
+          "status": "SUCCESS"
+        },
+        {
+          "name": "Contexte",
+          "status": "SUCCESS"
+        },
+        {
+          "name": "Compiler",
+          "status": "SUCCESS"
+        },
+        {
+          "name": "Tests",
+          "status": "SUCCESS"
+        },
+        {
+          "name": "JAR",
+          "status": "SUCCESS"
+        },
+        {
+          "name": "Executer",
+          "status": "SUCCESS"
+        },
+        {
+          "name": "Livrer main",
+          "status": "SUCCESS"
+        },
+        {
+          "name": "Declarative: Post Actions",
+          "status": "SUCCESS"
+        }
+      ]
+    }
+  ]
+}
