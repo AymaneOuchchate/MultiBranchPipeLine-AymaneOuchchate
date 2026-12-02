@@ -1,7 +1,7 @@
 # TP Multibranch Pipeline
 
 **Étudiant : Aymane Ouchchate**  
-**Dépôt : MultiBranchPipeLine-AymaneOuchchate**
+**Dépôt : [MultiBranchPipeLine-AymaneOuchchate](https://github.com/AymaneOuchchate/MultiBranchPipeLine-AymaneOuchchate)**
 
 Ce projet illustre un job Jenkins **Multibranch Pipeline** : un scan Git découvre
 les branches contenant un `Jenkinsfile` et crée un sous-job indépendant par branche.
@@ -10,7 +10,7 @@ un JAR et le lancent. Seule `main` archive le livrable et sa provenance.
 
 ## Branches
 
-| Branche | Rôle | Tests prévus | Livraison Jenkins |
+| Branche | Rôle | Tests réussis | Livraison Jenkins |
 | --- | --- | ---: | --- |
 | `main` | Version stable | 12 | JAR et provenance archivés |
 | `develop` | Intégration | 12 | Étape ignorée volontairement |
@@ -66,7 +66,45 @@ par exemple le plugin GitHub Branch Source.
 
 ## Captures et rapport
 
-Les captures réelles et le rapport seront ajoutés après validation des builds.
+Validation réelle le **2 décembre 2026** sous **Jenkins 2.580.2** : les builds
+**n° 2** de `main`, `develop` et `feature/moyenne` sont tous en **SUCCESS**.
+Les sources ont été récupérées directement depuis **GitHub par HTTPS**.
+Les trois branches totalisent **40 tests réussis**, sans échec ni test ignoré
+(12 + 12 + 16 ; il s'agit d'exécutions par branche, pas de 40 tests distincts).
+
+Les commits, durées, résultats JUnit et statuts de chaque étape sont conservés
+dans [les preuves d'exécution](docs/preuves-execution.json).
+Les captures correspondent à ces builds ; les commits ultérieurs ajoutent
+uniquement les preuves et la documentation, sans modifier le code ni le Jenkinsfile.
+
+### Trois branches découvertes
+
+![Trois sous-jobs Multibranch réussis](docs/captures/01-branches-success.jpg)
+
+### Pipeline main et livraison
+
+![Toutes les étapes main réussissent](docs/captures/02-main-pipeline.jpg)
+
+### Branche feature et condition de livraison
+
+La case blanche de **Livrer main** indique une étape ignorée volontairement.
+Elle ne constitue pas un échec du build.
+
+![Livraison ignorée sur la branche feature](docs/captures/03-feature-pipeline.jpg)
+
+### Tests de la branche feature
+
+![Les seize tests de feature réussissent](docs/captures/04-feature-tests.jpg)
+
+### Scan GitHub et artefacts
+
+![Indexation des trois branches depuis GitHub](docs/captures/05-scan-github.jpg)
+
+![JAR et fichier de provenance archivés sur main](docs/captures/06-main-artefacts.jpg)
+
+Le petit rapport est disponible au
+[format Word avec les captures](Rapport_MultiBranchPipeline_AymaneOuchchate.docx)
+et au [format Markdown](RAPPORT.md).
 
 ## Remise
 
